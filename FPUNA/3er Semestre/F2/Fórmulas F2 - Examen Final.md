@@ -1,4 +1,4 @@
-﻿# Fórmulas F2 - Examen Final (Física 2)
+# Fórmulas F2 - Examen Final (Física 2)
 
 > 📖 [[Sears Zemansky Vol. 2.pdf|Sears Zemansky Vol. 2]] · [[Unidad 3 - Circuitos de Corriente Continua 1.pdf|Unidad 3 - Circuitos de CC (1).pdf]] · [[Unidad 4 - Magnetismo.pdf|Unidad 4 - Magnetismo.pdf]] · [[Unidad 5 - Inducción Electromagnética.pdf|Unidad 5 - Inducción Electromagnética.pdf]] · [[Unidad 6 - Circuitos en corriente alterna.pdf|Unidad 6 - Circuitos en C.A.pdf]]
 
